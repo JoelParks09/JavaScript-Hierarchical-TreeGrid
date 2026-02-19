@@ -1,0 +1,14 @@
+@import '@mescius/wijmo.styles/wijmo.css';
+@import 'bootstrap/dist/css/bootstrap.css';
+
+body {
+  margin: 12px;
+}
+
+.wj-flexgrid {
+  width: 800px;
+}
+
+.wj-cell.wj-group:not(.wj-state-selected):not(.wj-state-multi-selected) {
+  background-color: white;
+}
